@@ -1,0 +1,105 @@
+<section class="forms-section">
+    <h2><i class="fas fa-envelope"></i> Contáctanos</h2>
+    <div class="form-row">
+
+        <div class="form-card animated-form" id="contacto">
+            <h2>Contáctenos</h2>
+            <form id="frmContacto" action="#" method="post">
+                <div class="form-group">
+                    <i class="fas fa-user"></i>
+                    <input type="text" id="txtNombreContacto" placeholder="Nombre" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-envelope"></i>
+                    <input type="email" id="txtCorreoContacto" placeholder="Correo" required>
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-phone"></i>
+                    <input type="tel" id="txtTelefonoContacto" placeholder="Teléfono">
+                </div>
+                <div class="form-group">
+                    <i class="fas fa-comment"></i>
+                    <textarea id="txtMensajeContacto" placeholder="Mensaje" required></textarea>
+                </div>
+                <button type="submit">
+                    <i class="fas fa-paper-plane"></i> Enviar Mensaje
+                </button>
+            </form>
+        </div>
+
+        <div class="sugerencias-box animated-form" id="sugerencias">
+            <div class="sug-info">
+                <h3><i class="fas fa-store"></i> Información de Contacto</h3>
+                <p><i class="fas fa-map-marker-alt"></i> <strong>Dirección</strong><br> Ica, Perú</p>
+                <p><i class="fas fa-phone"></i> <strong>Teléfono</strong><br> +51 987 654 321</p>
+                <p><i class="fas fa-whatsapp"></i> <strong>WhatsApp</strong><br> +51 987 654 322</p>
+                <p><i class="fas fa-envelope"></i> <strong>Correo</strong><br> contacto@electronicsperu.pe</p>
+            </div>
+
+            <div class="sug-form">
+                <h2>Sugerencias</h2>
+                <p>Tu opinión nos ayuda a mejorar</p>
+                <form id="frmSugerencias" action="#" method="post">
+                    <input type="text" id="txtNombreSugerencia" placeholder="Nombre" required>
+                    <input type="email" id="txtCorreoSugerencia" placeholder="Email" required>
+                    <select id="txtTipoSugerencia">
+                        <option value="General">Tipo de sugerencia</option>
+                        <option value="Productos">Productos</option>
+                        <option value="Atencion">Atención</option>
+                        <option value="Envios">Envíos</option>
+                        <option value="Web">Página web</option>
+                    </select>
+                    <textarea id="txtSugerencia" placeholder="Escribe tu sugerencia..." required></textarea>
+                    <button type="submit">
+                        <i class="fas fa-lightbulb"></i> Enviar Sugerencia
+                    </button>
+                </form>
+            </div>
+        </div>
+
+        <div class="form-card animated-form" id="reclamos">
+            <h2>Libro de Reclamaciones</h2>
+            <form id="frmReclamos" action="#" method="post">
+                <h3>Identificación del consumidor</h3>
+                <div class="form-row-mini">
+                    <input type="text" id="txtNombreReclamo" placeholder="Nombre *" required>
+                    <input type="text" id="txtDni" placeholder="DNI/CE *" required>
+                </div>
+                <input type="text" id="txtDomicilio" placeholder="Domicilio *" required>
+                <div class="form-row-mini">
+                    <input type="tel" id="txtTelefonoReclamo" placeholder="Teléfono *" required>
+                    <input type="email" id="txtCorreoReclamo" placeholder="Correo *" required>
+                </div>
+
+                <h3>Detalle del bien contratado</h3>
+                <select id="txtTipoBien" required>
+                    <option value="">Tipo de Bien *</option>
+                    <option value="producto">Producto</option>
+                    <option value="servicio">Servicio</option>
+                </select>
+                <input type="number" id="txtMonto" placeholder="Monto reclamado S/." required>
+                <input type="text" placeholder="Número de pedido">
+
+                <h3>Detalle de la reclamación</h3>
+                <select id="txtTipoReclamo" required>
+                    <option value="">Tipo de Reclamación *</option>
+                    <option value="reclamo">Reclamo</option>
+                    <option value="queja">Queja</option>
+                </select>
+                <textarea id="txtDetalle" placeholder="Detalle de su reclamación" required></textarea>
+                <textarea id="txtSolicitud" placeholder="Pedido del consumidor" required></textarea>
+
+                <button type="submit">
+                    <i class="fas fa-file-signature"></i> ENVIAR RECLAMACIÓN
+                </button>
+            </form>
+        </div>
+
+    </div>
+</section>
+
+<section class="mapa">
+    <h2><i class="fas fa-map-marked-alt"></i> Ubícanos</h2>
+    <p>📍 Ica, Perú - Zona comercial del Centro Histórico</p>
+    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3870.347371131954!2d-75.74998366112972!3d-14.056653323962!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9110e3b577316c29%3A0x8d9a3ca627a56d4a!2sElectronics%20Peru%20Store!5e0!3m2!1ses-419!2sus!4v1784934635728!5m2!1ses-419!2sus" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+</section>
